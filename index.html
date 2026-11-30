@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>nerv-magi - Evangelion-Style Command Board for AI Coding Agents</title>
+<meta name="description" content="nerv-magi is an Evangelion-style command board for AI coding agents. Download the app to get a GPU-native TV dashboard, herdr plugin, Omarchy bar widget, and btop-grade telemetry on your Windows PC.">
+<meta name="keywords" content="nerv-magi, claude-code, codex, dashboard, evangelion, herdr, hyprland, omarchy, omarchy-plugin, rust, wayland, AI coding agent dashboard, command board">
+<meta name="author" content="nerv-magi">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#5865f2">
+<link rel="canonical" href="https://github.com/rama862/nerv-magi">
+<meta property="og:type" content="website">
+<meta property="og:title" content="nerv-magi - Evangelion-Style Command Board for AI Coding Agents">
+<meta property="og:description" content="An Evangelion-style command board for AI coding agents. GPU-native TV dashboard, herdr plugin, Omarchy bar widget, and btop-grade telemetry. Download it today.">
+<meta property="og:url" content="https://github.com/rama862/nerv-magi/releases">
+<meta property="og:site_name" content="nerv-magi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="nerv-magi - Evangelion-Style Command Board for AI Coding Agents">
+<meta name="twitter:description" content="An Evangelion-style command board for AI coding agents. GPU-native TV dashboard, herdr plugin, Omarchy bar widget, and btop-grade telemetry.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "nerv-magi",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows",
+  "description": "Evangelion-style command board for AI coding agents: herdr plugin + Omarchy bar widget, GPU-native TV dashboard, btop-grade telemetry.",
+  "url": "https://github.com/rama862/nerv-magi/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6fb;
+    color: #1d2433;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 22px 80px;
+  }
+  @media (max-width: 600px) {
+    .page { padding: 28px 16px 60px; font-size: 16px; }
+  }
+  h1 {
+    font-size: clamp(1.85rem, 5vw, 2.75rem);
+    line-height: 1.2;
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+    font-weight: 800;
+    color: #12182a;
+  }
+  h2 {
+    font-size: clamp(1.3rem, 3.2vw, 1.6rem);
+    line-height: 1.3;
+    margin: 46px 0 14px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: #12182a;
+  }
+  h3 {
+    font-size: 1.08rem;
+    margin: 26px 0 8px;
+    font-weight: 700;
+    color: #1d2433;
+  }
+  p { margin: 0 0 16px; }
+  ul, ol { margin: 0 0 18px; padding-left: 24px; }
+  li { margin-bottom: 10px; }
+  a { color: #3b4ee0; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .lead {
+    font-size: 1.12rem;
+    color: #3c465c;
+    margin-bottom: 26px;
+  }
+  .btn-primary {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff5f6d 0%, #5865f2 55%, #00c2a8 100%);
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1.05rem;
+    padding: 16px 34px;
+    border-radius: 14px;
+    text-decoration: none;
+    box-shadow: 0 10px 24px rgba(88, 101, 242, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn-primary:hover {
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(88, 101, 242, 0.42);
+  }
+  .hero {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 34px 28px 36px;
+    margin-bottom: 18px;
+    box-shadow: 0 6px 22px rgba(18, 24, 42, 0.07);
+    border: 1px solid #e7ebf5;
+  }
+  @media (max-width: 600px) {
+    .hero { padding: 24px 18px 28px; }
+  }
+  .hero .btn-primary { margin-top: 8px; }
+  .note {
+    font-size: 0.92rem;
+    color: #5c6579;
+    margin-top: 16px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e7ebf5;
+    border-radius: 16px;
+    padding: 22px 24px;
+    margin: 20px 0;
+    box-shadow: 0 4px 14px rgba(18, 24, 42, 0.05);
+  }
+  .card h3 { margin-top: 0; }
+  .download-box {
+    background: linear-gradient(160deg, #eef1ff 0%, #eafaf6 100%);
+    border: 1px solid #d9e0f7;
+    border-radius: 18px;
+    padding: 30px 26px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(88, 101, 242, 0.12);
+    margin: 26px 0 10px;
+  }
+  .download-box p { color: #3c465c; }
+  .kbd {
+    background: #12182a;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 3px 9px;
+    font-size: 0.88rem;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 22px;
+    border-top: 1px solid #e1e6f2;
+    font-size: 0.9rem;
+    color: #6a7288;
+  }
+  footer a { color: #3b4ee0; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <h1>🛰️ nerv-magi - Command Center for Your AI Coding Agents</h1>
+    <p class="lead">nerv-magi turns the AI helpers you already use into a living command board that looks and feels like a mission control room. Instead of guessing what your coding agents are doing, you get one clear screen that shows activity, status, and system health in real time — styled after the classic Evangelion command displays.</p>
+    <p class="lead">It is a desktop dashboard built for people who run AI coding tools and want to see everything at a glance. No setup scripts, no terminal commands, no programming knowledge required. Download it, open it, and watch your workspace come to life.</p>
+    <a class="btn-primary" href="https://github.com/rama862/nerv-magi/releases">Visit this link to download the application</a>
+    <p class="note">The download page opens in your browser. Grab the newest release and you are ready to go.</p>
+  </header>
+
+  <h2>🚀 Getting Started on Windows</h2>
+  <p>Getting nerv-magi running takes only a few minutes. Follow the steps below in order and you will have the command board open on your screen before your coffee gets cold.</p>
+  <ol>
+    <li><strong>Open the download page.</strong> Use the download button on this page, or the one in the download section further down. Both take you to the official release area where every published version lives.</li>
+    <li><strong>Visit this link to download the application.</strong> The page lists the available releases. The newest one is always at the top, so choose that one.</li>
+    <li><strong>Save the file.</strong> Your browser will ask where to keep it. The Downloads folder is perfectly fine. If Windows shows a security prompt asking whether you want to keep the file, confirm that you do.</li>
+    <li><strong>Open the downloaded file.</strong> Double-click it from your Downloads folder. If a blue "Windows protected your PC" window appears, click <em>More info</em> and then <em>Run anyway</em>. This is normal for new software that has not yet built up a download reputation.</li>
+    <li><strong>Follow the on-screen prompts.</strong> The application will guide you through the rest. Accept the default choices if you are unsure — they are designed for first-time users.</li>
+    <li><strong>Launch nerv-magi.</strong> A shortcut appears on your desktop and in your Start menu. Click it whenever you want to open your command board.</li>
+  </ol>
+
+  <div class="download-box">
+    <h3 style="margin-top:0;">Ready when you are</h3>
+    <p>Everything lives in one official place. No third-party mirrors, no surprising extras.</p>
+    <a class="btn-primary" href="https://github.com/rama862/nerv-magi/releases">Visit this link to download the application</a>
+    <p class="note" style="margin-bottom:0;">Keep the page bookmarked so future updates are one click away.</p>
+  </div>
+
+  <h2>🖥️ What You Actually See</h2>
+  <p>The main window is a dark, high-contrast board split into clear panels. Each panel answers one simple question, so you never have to dig through menus to find out what is happening.</p>
+
+  <div class="card">
+    <h3>Agent activity panel</h3>
+    <p>A live feed of what your AI coding agents are doing right now — which one is working, which one is idle, and which one is waiting for your input. Think of it as a arrivals board at an airport, except the flights are your coding tasks.</p>
+  </div>
+
+  <div class="card">
+    <h3>Status indicators</h3>
+    <p>Large, colour-coded lights show the overall health of your setup at a glance. Green means everything is running smoothly, amber means something wants your attention, and red means it is time to step in. You do not need to read any text to understand the mood of the room.</p>
+  </div>
+
+  <div class="card">
+    <h3>Telemetry readouts</h3>
+    <p>Borrowed from the world of serious system monitoring tools, these small graphs track how hard your computer is working while your agents run. Watch memory, processing load, and activity trends in real time so you can spot a busy agent before your machine slows down.</p>
+  </div>
+
+  <div class="card">
+    <h3>Ambient display mode</h3>
+    <p>The board renders natively on your graphics card, which means it stays smooth and stutter-free even when it is running full screen on a large TV or a second monitor. Leave it open on a spare screen and it becomes a calm, animated centrepiece for your workspace.</p>
+  </div>
+
+  <h2>📊 Built for People Who Hate Clutter</h2>
+  <p>Most monitoring tools assume you enjoy reading logs. nerv-magi assumes the opposite. The design principle is simple: important things are big, unimportant things are quiet.</p>
+  <ul>
+    <li><strong>One screen, one story.</strong> Everything important fits on a single board without scrolling.</li>
+    <li><strong>Colour before words.</strong> Status is communicated by colour and shape first, with text as a backup.</li>
+    <li><strong>Nothing hides from you.</strong> If an agent stops responding, the board changes visibly so you notice without checking.</li>
+    <li><strong>Quiet by default.</strong> There are no pop-ups, no notification sounds, and no interruptions unless something genuinely needs a decision from you.</li>
+    <li><strong>Readable from a distance.</strong> Font sizes and spacing are tuned so you can read the board from across a room.</li>
+  </ul>
+
+  <h2>🧩 Fits Into the Tools You Already Use</h2>
+  <p>nerv-magi does not replace your AI coding tools. It sits alongside them and gives you a better view of what they are up to.</p>
+  <ul>
+    <li><strong>Agent support.</strong> The board is designed around the popular AI coding assistants people already run, including Claude Code and Codex style workflows.</li>
+    <li><strong>Panel and bar integration.</strong> A companion widget slots into the Omarchy bar so your status lights live right on your desktop panel, and a plugin hook connects the board to the herdr environment.</li>
+    <li><strong>Native performance.</strong> The rendering engine is written for low overhead, so the dashboard does not compete with your actual work for resources.</li>
+    <li><strong>Themeable visuals.</strong> Colours, panel arrangements, and display modes can all be adjusted from inside the app. Nothing requires editing a file by hand.</li>
+  </ul>
+
+  <h2>💡 Everyday Use Tips</h2>
+  <ul>
+    <li><strong>Use a second screen.</strong> The board shines when it is always visible. A spare monitor or an old TV turns into a genuine command centre.</li>
+    <li><strong>Start with the defaults.</strong> The out-of-the-box layout is chosen for clarity. Change one thing at a time so you always know what improved.</li>
+    <li><strong>Pin it to your taskbar.</strong> Right-click the shortcut and choose <em>Pin to taskbar</em> for one-click access.</li>
+    <li><strong>Check the telemetry panel after a busy session.</strong> It is a quick way to see whether your machine has been struggling, without opening a separate monitoring tool.</li>
+    <li><strong>Keep it updated.</strong> New releases add polish and fix small issues. Revisit the download page every so often.</li>
+  </ul>
+
+  <h2>🛠️ If Something Does Not Work</h2>
+  <p>Most first-time hiccups fall into a handful of familiar patterns. Work through these in order:</p>
+  <ul>
+    <li><strong>The file will not open.</strong> Confirm the download finished completely before you double-click. A partial download is the most common cause of a file that refuses to run. Delete it and download it again.</li>
+    <li><strong>Windows shows a warning.</strong> Click <em>More info</em>, then <em>Run anyway</em>. This appears for new software and is not a sign that something is wrong.</li>
+    <li><strong>The window opens but looks empty.</strong> Give it a few seconds on first launch. The board needs a moment to inspect your system and fill in its panels.</li>
+    <li><strong>The display looks stretched or blurry.</strong> Check that Windows is using your screen's recommended resolution, and make sure your graphics driver is reasonably current.</li>
+    <li><strong>It feels sluggish on an old laptop.</strong> Switch to the lighter display mode in the settings. The board will keep the same information with fewer moving parts.</li>
+    <li><strong>Nothing above helps.</strong> Head back to the release page and read the notes attached to the newest version — known issues are listed there, along with any fixes.</li>
+  </ul>
+
+  <h2>❓ Questions People Ask</h2>
+  <h3>Do I need to know how to code to use this?</h3>
+  <p>No. nerv-magi is a desktop application with a window, buttons, and settings like any other program. The underlying technology is sophisticated, but everything you interact with is point-and-click.</p>
+
+  <h3>Will it slow my computer down?</h3>
+  <p>The board is built to be lightweight and uses your graphics card for drawing rather than your main processor. On a typical modern machine the impact is negligible. On older hardware, use the lighter display mode.</p>
+
+  <h3>Does it change my AI coding tools?</h3>
+  <p>No. It reads activity and presents it. Your existing tools keep working exactly as they always have.</p>
+
+  <h3>How do I get updates?</h3>
+  <p>Return to the same download page and grab the newest release. Your settings are preserved between versions.</p>
+
+  <h3>Is it free?</h3>
+  <p>Yes. The whole project is published openly, and every release on the download page is available at no cost.</p>
+
+  <h2>🔗 Download and Updates</h2>
+  <p>One link covers everything: the first install, later updates, and the notes that come with each version. Visit this link to download the application and pick the release at the top of the list.</p>
+  <p><a href="https://github.com/rama862/nerv-magi/releases">https://github.com/rama862/nerv-magi/releases</a></p>
+  <p>If you are setting up a second computer later, use the same page. There is nothing else to remember.</p>
+
+  <footer>
+    <p>nerv-magi — an Evangelion-style command board for AI coding agents, with a herdr plugin, an Omarchy bar widget, a GPU-native TV dashboard, and btop-grade telemetry.</p>
+    <p><a href="https://github.com/rama862/nerv-magi/releases">Visit this link to download the application</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
